@@ -130,9 +130,26 @@ async function main() {
 
 main().catch(console.error)
 ```
-
 ---
 
+## Local Development Setup (For Contributors)
+
+This section is intended for developers who want to run Daytona locally
+and contribute to the project.
+
+### Prerequisites
+- Go (latest stable version)
+- Docker
+- Git
+- Node.js (if frontend is required)
+
+
+
+### Clone the Repository
+```bash
+git clone https://github.com/daytonaio/daytona.git
+cd daytona
+```
 ## Contributing
 
 Daytona is Open Source under the [GNU AFFERO GENERAL PUBLIC LICENSE](LICENSE), and is the [copyright of its contributors](NOTICE). If you would like to contribute to the software, read the Developer Certificate of Origin Version 1.1 (https://developercertificate.org/). Afterwards, navigate to the [contributing guide](CONTRIBUTING.md) to get started.
